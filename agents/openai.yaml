@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clarify Intent"
+  short_description: "Turn scattered thoughts into a request you can confirm"
+  default_prompt: "Use $clarify-intent to help me put my idea into words. Ask one question at a time and wait for my approval before acting."
